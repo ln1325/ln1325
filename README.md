@@ -1,6 +1,4 @@
 <div align="center">
-<h1>北京时间 2026年11月28日00时至11月30日24时 我将进行美术联考，届时我将暂停更新仓库</h1>
-<br>
 <h3>👋 嗨，你找到了一个非常雷霆抽象的人并进入了她的雷霆大主页！！</h3>
 
 ### ---- ✨ 欢迎来到我的 GitHub 小宇宙 ✨ ----
@@ -109,7 +107,6 @@ def searching_food(food):
 | 项目 | 介绍 | 当前状态 |
 |---|---|---|
 | [animals](https://github.com/ln1325/animals) | 一个让我很开心的小作品，这很“艺术人”！ | 🛠️ 正在开发 |
-| [sketch-full-scene](https://github.com/ln1325/sketch-full-scene) | 美术联考素材库 - 速写素材_场景模版 | 最完整的速写考试答卷画面参考，要看看吗？ |
 | [readable-code-skill](https://github.com/ln1325/readable-code-skill) | 闲的没事干跟AI一起做了一个skill | 已经不知道怎么写下去了，用完记得给我”锐评”👊😆 |
 
 ## 🎲 今日份小目标
