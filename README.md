@@ -65,24 +65,37 @@ def eating(yummy_food):
                     [
                         “我去！真是人间美味啊😋美美食之好吧”,
                         “好吃多吃（流口水大嚼特嚼）”,
+                        “肥就肥了，吃得开心才好，我继续吃…”,
+—                       “世间怎能有如此美味💗”,
                         “（美味到不能用言语形容，只是嚼嚼）”
                     ]
             ))
             sleep(2)    #并非睡觉，而是回味
         except KeyboardInterrupt:
             print(“我去！为啥不让我吃啊😭”)
-def searching_food(food):
-    forbidden = [
-        “螺蛳粉”,”榴莲”,”榴莲糖”,”榴莲披萨”,
-        ”辣椒”,”藤椒”,”八角”,”姜”,”菠萝蜜”
-    ]
+            searching_food()    # 依旧乞食
 
+def searching_food():
+    “”“持续乞食中…”“”
+    while True:
+        fd = input(”求投喂：”)
+        chk_food(fd)
+
+def chk_food(food):
+    “””以防你投喂一些不应该投喂的东西/没有东西给我吃”””
+    forbidden = [
+        “螺蛳粉”,”榴莲”,”榴莲糖”,”榴莲披萨”,”榴莲雪糕”,
+        ”辣椒”,”藤椒”,”八角”,”姜”,”菠萝蜜”,”白萝卜”,
+        “韭菜”,”芹菜”,”香菜”,”马蹄”,”罗汉果”
+    ]
     if food in forbidden:
         print(“（闪身步）（幸福者退让）拿开，已婉拒💔”)
     #这个if的判断你就当作是空气好啦，那种很复杂的判断逻辑我懒得写以防你知道我爱吃炸薯条炸薯角…
-    if “food is yummy”:
+    elif “food is yummy”:
         eating(food)
-
+    else:
+        print(“nothing to eat…”)
+        searching_food()
 ```
 
 ---
